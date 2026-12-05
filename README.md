@@ -4,7 +4,7 @@ I'm a visual designer and web developer with a rare blend of design and technica
 
 ### Connect + Hire Me ฅ^>⩊<^ฅ
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/phoebeperalta)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedIn&logoColor=white)](https://linkedin.com/in/phoebetperalta)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/phoebetperalta)
 [![Framer](https://img.shields.io/badge/Framer-1769ff.svg?logo=framer&logoColor=white)](https://phoebe-peralta-2026.framer.website/)
 [![Upwork](https://img.shields.io/badge/Upwork-%230077B5.svg?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c455c3fa8c2d0079)
 
