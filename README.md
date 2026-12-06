@@ -1,6 +1,10 @@
 ### About [![Decoration](https://img.shields.io/badge/-૮꒰·ᴗ·꒱ა-181717)](#)
 I'm a visual designer and web developer with a rare blend of design and technical skills. Freelancing 10+ years on Upwork completing 100+ successful contracts.
 
+### Repo Contributions [![Decoration](https://img.shields.io/badge/-(˶>⩊<˶)-181717)](#)
+
+- **[SmartComment](https://github.com/zjunlp/smartcomment/tree/6683bf85dac45b1f7ae5d784a0e40426fe6d89a6/smartcomment)** — SmartComment is a lightweight Python tracing toolkit for recording execution graphs from existing systems. It lets developers annotate variables, operations, and dependencies without reorganizing the original program. I built and debugged front-end code using HTML, CSS, and JavaScript via ticketing system and work was done in an AWS Workspace using VS Code, so it isn’t reflected in the repository’s Git history.
+
 
 ### Connect + Hire Me [![Decoration](https://img.shields.io/badge/-ฅ^>⩊<^ฅ-181717)](#)
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/phoebeperalta)
