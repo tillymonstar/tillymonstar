@@ -5,6 +5,8 @@ I'm a visual designer and web developer with a rare blend of design and technica
 
 - **[SmartComment](https://github.com/zjunlp/smartcomment/)** — SmartComment is a lightweight Python tracing toolkit for recording execution graphs from existing systems. It lets developers annotate variables, operations, and dependencies without reorganizing the original program. I built and debugged front-end code using HTML, CSS, and JavaScript via ticketing system and work was done in an AWS Workspace using VS Code, so it isn’t reflected in the repository’s Git history.
 
+- **[Navidrome Metadata](https://github.com/tillymonstar/navidrome-metadata)** — Navidrome is a Music Server and Streamer compatible with Subsonic/Airsonic. I am working on developing new UI natively that allows changes to metadata for music files so you can better organize your music. 
+
 
 ### Connect + Hire Me [![Decoration](https://img.shields.io/badge/-ฅ^>⩊<^ฅ-181717)](#)
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/phoebeperalta)
