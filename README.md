@@ -1,5 +1,5 @@
 ### About [![Decoration](https://img.shields.io/badge/-૮꒰·ᴗ·꒱ა-181717)](#)
-I'm a visual designer and web developer with a rare blend of design and technical skills. Freelancing 10+ years on Upwork completing 100+ successful contracts.
+I'm a visual designer and web developer with a rare blend of design and technical skills. My freelance experience includes completing 100+ successful Upwork contracts and earning top-rated status while collaborating with diverse remote teams and agency environments.
 
 ### Repo Contributions [![Decoration](https://img.shields.io/badge/-(˶>⩊<˶)-181717)](#)
 
